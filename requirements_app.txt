@@ -1,0 +1,11 @@
+# Additional dependencies for the smoke detection app
+# (YOLOv5 requirements are installed separately)
+
+# GUI and visualization extras
+matplotlib>=3.3.0
+tkinter-dev
+python3-tk
+
+# Additional utilities that might be needed
+python-dotenv
+configparser

@@ -1,0 +1,31 @@
+# Docker and build artifacts
+*.tar.gz
+*.tar
+docker-build.log
+build.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data and temporary files
+data/*
+!data/.gitkeep
+temp/
+logs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes and containers
+docker-compose.override.yml
