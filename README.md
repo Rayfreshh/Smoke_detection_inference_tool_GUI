@@ -11,10 +11,16 @@ A containerized smoke detection application powered by YOLOv5 and Vitis-AI accel
 - **GPU**: NVIDIA GPU with CUDA support
 - **X11**: For GUI display (Linux/Windows with WSL2)
 
-### 1. Build the Container
+### 1. Get the Code
 
 ```bash
-cd smoke-detector-app/
+git clone https://github.com/Rayfreshh/Smoke_detection_inference_tool_GUI.git
+cd Smoke_detection_inference_tool_GUI
+```
+
+### 2. Build the Container
+
+```bash
 ./build.sh
 ```
 
@@ -24,7 +30,7 @@ This creates a Docker image tagged as `smoke-detector-gui:latest` with:
 - Smoke detection GUI application
 - Pre-configured conda environment
 
-### 2. Run the Application
+### 3. Run the Application
 
 ```bash
 ./run.sh
